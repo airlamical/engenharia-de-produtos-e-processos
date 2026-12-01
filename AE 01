@@ -1,42 +1,23 @@
 AE 01 - Artefato de Entrega
-
-
 1. Problema Investigado
-Um funcionário responsável pelo setor de contabilidade possui diversas demandas adicionais em sua rotina. Além da conferência de valores de entrada e saída, precisa atender clientes, realizar pagamentos e executar compras. Por diversas vezes, pessoas que moram em regiões distantes entram em contato tentando agendar atendimento imediato quando o funcionário não está no loca, ou ocorre de haver aglomerado de clientes em um mesmo horário. Devido as diversas atividades diárias, há disfunções na agenda, gerando choques nos horários ou atrasos em entregas urgentes. 
-
+No setor de Almoxarifado existem dois tipo de materiais a serem requisitados: Matéria-Prima (MP) e Manutenção, Reparo e Operação (MRO). Na empresa se utiliza o sistema SAP, mas, ainda que requisitado no SAP, os requisitantes de MP costumam sinalizar o número da reserva por e-mail. Em um dia, somam cerca de 150 e-mails, correndo o risco de algum passar desapercebido, principalmente se tratando de insumos que precisam ser atendidos com urgência.
 2. Quem é afetado?
-Usuário principal: funcionário do setor.
-Outras pessoas ou processos afetados: Clientes/Demandas diárias.
-
+Requisitantes e o setor também pode se prejudicar por não cumprir conforme as demandas.
 3. O que eu já sei?
-- Não utilizam pacote Microsoft 365;
-- Atividades repetitivas que poderiam ser automatizadas;
--
-
+Há três pessoas disponíveis para realização do atendimento e um operador logístico para transportar os insumos para outras unidades, além dos operadores logísticos do setor de Movimentação Interna.
 4. O que eu acho que sei?
-- Não há registros em agendas digitais;
-- Não há utilização de IA nos processos.
--
-
+Não há ordem de prioridade para atendimento e não há comprovantes em listas ou excel para guardar os dados dos pedidos, se foram atendidos ou não.
 5. O que eu ainda não sei?
-Na verdade, não tenho ciência de como exatamente ocorre os processos. Para isso, será necessária uma análise com o colaborador da empresa, a fim de investigar como as atividades são executadas, a causa raiz e quais são as ferramentas que podem ser implementadas para resolução do problema.
-
+Como se comunicam para atender as reservas por e-mail, visto que três pessoas estão disponíveis para esse serviço e ele é demandado por e-mail.
 6. O que eu preciso descobrir?
-- Quais são as atividades diárias;
-- Como as atividades são executadas;
-- De que forma elas impactam;
-- Quais ferramentas podem ser implementadas;
-- Qual a forma mais viável para a empresa adquirir essas ferramentas.
-
+- Como separam as demandas;
+- De que forma priorizam;
+- O que fazem para não haver duplicidade no atendimento;
+- Se há outras ferramentas de comunicação para atendimento da reserva.
 7. Como vou investigar?
-O QUE PRECISO CERTO
-1. Atividades distintas
-2. Quais ferramentas implementar
+O QUE VOU FAZER
+Analisando o procedimento e verificando as possibilidades de implementar alguma ferramenta para otimizar o processo e melhorar a visibilidade, conferência e comprovação das reservas atendidas, a fim de gerar indicadores também.
 
-COMO VOU INVESTIGAR
-1. Entrevista
-2. Conversa com colaborador
-3. Registro dos procedimentos 
 4. Observação
 
 8. Que evidência eu espero encontrar?

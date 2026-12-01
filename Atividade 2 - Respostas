@@ -1,17 +1,13 @@
 1) Onde acontece?
-O problema ocorre no setor de contabilidade de uma empresa.
-
+O problema ocorre no setor de Almoxarifado de uma indústria, especificamente no processo de comunicação e atendimento das requisições de materiais.
 2) Quem é afetado?
-O funcionário, quando sobrecarregado. 
-
+Os almoxarifes, responsáveis pelo atendimento das requisições, e os requisitantes, que dependem do fornecimento dos materiais solicitados.
 3) O que acontece?
-O funcionário possui atividades rotineiras no setor, focado na área da contabilidade. Porém, demais atividades são atribuídas a ele, incluindo atendimento a outras pessoas, realização de compras e realizar agendamentos.
-
+As requisições de materiais são registradas no sistema SAP, mas precisam ser comunicadas por outro meio, especificamente o e-mail, para que o atendimento seja realizado. Essa prática apresenta baixa segurança no acompanhamento das solicitações, pois não constitui um fluxo formalizado de controle e não permite gerar indicadores para avaliar o desempenho do setor.
 4) Qual o impacto percebido?
-Desencontro de horários não agendados, a sobrecarga de ações e desfoco nas atividades realizadas devido as interrupções constantes.
-
+Existe o risco de e-mails não serem visualizados ou respondidos, ocasionando solicitações não atendidas, atrasos no fornecimento de materiais e dificuldades no acompanhamento das demandas. Além disso, a ausência de registros estruturados dificulta o controle dos atendimentos e a identificação de possíveis falhas no processo.
 5) Como você descobriu isso?
-Pesquisa observacional exploratória.
-
+A situação foi identificada durante a mudança de turno no setor, enquanto os colaboradores aprendiam a executar as atividades. Nesse momento, surgiu o questionamento sobre a possibilidade de melhorar o processo, e solicitaram minha opinião a respeito de alternativas para otimizar o fluxo de atendimento.
 6) O que você ainda não sabe?
-As ferramentas que podem ser integradas conforme a legislação da empresa e a aceitação no setor. 
+Como ocorre a distribuição das requisições entre os almoxarifes, quais critérios são utilizados para organizar e priorizar os atendimentos e se existem outros mecanismos de controle e comunicação além do e-mail.
+
